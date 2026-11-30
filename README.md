@@ -4,7 +4,7 @@ Patch de tradução, feito por fã e gratuito, para **The Machine** (Game Boy Co
 
 > **Este repositório não contém o jogo.** Você precisa da sua própria cópia. Compre na [Incube8 Games](https://incube8games.com/products/the-machine-gbc-digital-edition) ou conheça o jogo na [página do autor](https://benjelter.itch.io/the-machine).
 
-Projeto não oficial, sem vínculo com Ben Jelter ou a Incube8 Games. O jogo, seus textos e sua arte pertencem aos respectivos donos. Se você é um deles e quer alguma mudança ou a retirada do projeto, abra uma issue.
+Projeto não oficial, sem vínculo com Ben Jelter ou a Incube8 Games. O jogo, seus textos e sua arte pertencem aos respectivos donos.
 
 ## Como aplicar
 
@@ -55,4 +55,4 @@ O estilo e o glossário estão em [`traducao/GUIA.md`](traducao/GUIA.md) (com sp
 
 ## English
 
-Free, unofficial Brazilian Portuguese fan translation patch for **The Machine** (Game Boy Color) by Ben Jelter, published by Incube8 Games. **No game files are included**: you need your own copy ([buy it here](https://incube8games.com/products/the-machine-gbc-digital-edition)). Apply the `.bps` file to the ROM with the checksum above. Translated with AI assistance (Claude). Not yet played start to finish. Rights holders: open an issue for any change or takedown request.
+Free, unofficial Brazilian Portuguese fan translation patch for **The Machine** (Game Boy Color) by Ben Jelter, published by Incube8 Games. **No game files are included**: you need your own copy ([buy it here](https://incube8games.com/products/the-machine-gbc-digital-edition)). Apply the `.bps` file to the ROM with the checksum above. Translated with AI assistance (Claude). Not yet played start to finish.
