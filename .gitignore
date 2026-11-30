@@ -1,0 +1,7 @@
+# nunca envie ROMs
+/rom/
+*.gb
+*.gbc
+*.sav
+*.zip
+__pycache__/
